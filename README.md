@@ -2,7 +2,6 @@
 
 Software engineer and machine learning engineer from Brazil, working across full-stack development and AI engineering.
 
-- 🌱 **Now:** machine learning engineer at AgroAI
 - 🛠️ **I work on:** full-stack products in TypeScript and Python, APIs and system integration, and AI features with LLMs, agents and RAG
 - 🤝 **Open to:** conversations about software and AI engineering roles
 

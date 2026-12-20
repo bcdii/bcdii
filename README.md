@@ -7,7 +7,7 @@ Software and machine learning engineer from Brazil. I build tools that help deve
 See what a code change really affects before you accept it: what changed, which files depend on it, and what needs attention. Open source, local-first, for TypeScript and JavaScript.
 
 ```bash
-npx @ratel-dev/cli ui .
+npx @ratel-dev/cli ui 
 ```
 
 #### Stack

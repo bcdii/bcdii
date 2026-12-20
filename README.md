@@ -2,8 +2,7 @@
 
 Software engineer and machine learning engineer from Brazil, working across full-stack development and AI engineering.
 
-- 🛠️ **I work on:** full-stack products in TypeScript and Python, APIs and system integration, and AI features with LLMs, agents and RAG
-- 🤝 **Open to:** conversations about software and AI engineering roles
+I build full-stack products in TypeScript and Python, APIs and system integrations, and AI features with LLMs, agents and RAG.
 
 #### 🦡 Currently building: [Ratel](https://github.com/bcdii/Ratel)
 
@@ -19,6 +18,6 @@ npx @ratel-dev/cli ui .
 
 **AI engineering:** LLMs, AI agents, RAG, Ollama, prompt engineering
 
-#### Get in touch
+#### Links
 
 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO) · [Ratel](https://github.com/bcdii/Ratel) · [Ratel on npm](https://www.npmjs.com/package/@ratel-dev/cli)

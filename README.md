@@ -1,6 +1,10 @@
 ### Hi, I'm Bruno 👋
 
-Software and machine learning engineer from Brazil. I build tools that help developers ship with confidence.
+Software engineer and machine learning engineer from Brazil, working across full-stack development and AI engineering.
+
+- 🌱 **Now:** machine learning engineer at AgroAI
+- 🛠️ **I work on:** full-stack products in TypeScript and Python, APIs and system integration, and AI features with LLMs, agents and RAG
+- 🤝 **Open to:** conversations about software and AI engineering roles
 
 #### 🦡 Currently building: [Ratel](https://github.com/bcdii/Ratel)
 
@@ -16,6 +20,6 @@ npx @ratel-dev/cli ui .
 
 **AI engineering:** LLMs, AI agents, RAG, Ollama, prompt engineering
 
-#### Links
+#### Get in touch
 
-[Ratel](https://github.com/bcdii/Ratel) · [Ratel on npm](https://www.npmjs.com/package/@ratel-dev/cli)
+[LinkedIn](https://www.linkedin.com/in/SEU-USUARIO) · [Ratel](https://github.com/bcdii/Ratel) · [Ratel on npm](https://www.npmjs.com/package/@ratel-dev/cli)

@@ -20,4 +20,4 @@ npx @ratel-dev/cli ui .
 
 #### Links
 
-[LinkedIn](https://www.linkedin.com/in/SEU-USUARIO) · [Ratel](https://github.com/bcdii/Ratel) · [Ratel on npm](https://www.npmjs.com/package/@ratel-dev/cli)
+[Ratel](https://github.com/bcdii/Ratel) · [Ratel on npm](https://www.npmjs.com/package/@ratel-dev/cli)
